@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url(cr.jpg) no-repeat;
+    background-size: cover;
+
+    color: white;
+}
+.wrap{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px 20px;
+    border: solid white 1px;
+    border-radius: 10px;
+    background: transparent;
+    backdrop-filter: blur(5px);
+
+    
+}
+.wrap h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    
+}
+.wrap .inputbox input{
+    width: 100%;
+    height: 40px;
+    border: none;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    padding-left: 14px;
+    outline: none;
+}
+.wrap .rc{
+    display: flex;
+    gap: 50px;
+    margin-bottom: 15px;
+}
+.wrap button{
+    width: 100%;
+    height: 40px;
+    border: none;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    transition: background 300ms;
+}
+.wrap button:hover{
+    background: grey;
+}
+.wrap .newac{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 25px;
+}
+.wrap .newac a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+.wrap .newac a:hover{
+    text-decoration: underline;
+}
+.wrap .rc .rf input{
+    margin-right: 5px;
+}
+.wrap .rc a{
+    color: white;
+    text-decoration: none;
+}
+.wrap .rc a:hover{
+    text-decoration: underline;
+}
